@@ -1,3 +1,5 @@
+Code example for GetPixelRGBColor
+
 `from minwinpy import minwinpy`
 
 `#x, y pixel to get RGB color `
