@@ -1,13 +1,16 @@
 Code example for GetPixelRGBColor
 
-`from minwinpy import minwinpy`
+```
+from minwinpy import minwinpy
 
-`#x, y pixel to get RGB color `
+#x, y pixel to get RGB color 
+pos=[497,72]
 
-`pos=[497,72]`
+WindowsName="Your windows name"
+yourWindows= minwinpy(WindowsName)
 
-`WindowsName="Your windows name"`
+print (yourWindows.GetPixelRGBColor(pos))
 
-`yourWindows= minwinpy(WindowsName)`
 
-`print (yourWindows.GetPixelRGBColor(pos))`
+
+```
