@@ -8,9 +8,5 @@ pos=[497,72]
 
 WindowsName="Your windows name"
 yourWindows= minwinpy(WindowsName)
-
 print (yourWindows.GetPixelRGBColor(pos))
-
-
-
 ```
